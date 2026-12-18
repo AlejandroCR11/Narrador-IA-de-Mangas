@@ -1,0 +1,58 @@
+[
+  {
+    "imagen": "proyecto_actual/pag_006.jpg",
+    "texto": "¡Un peligro inminente aparece de la nada! La única opción que queda es huir para salvar sus vidas.",
+    "audio_voz": "proyecto_actual/voz_001.mp3",
+    "duracion_seg": 5.95,
+    "camara": "zoom_in_lento",
+    "sfx": "suspenso.mp3"
+  },
+  {
+    "imagen": "proyecto_actual/pag_007.jpg",
+    "texto": "¡Pero espera! En medio del caos, ¡una máquina expendedora cobra vida y los saluda! ¿Es una trampa o su salvación?",
+    "audio_voz": "proyecto_actual/voz_002.mp3",
+    "duracion_seg": 7.46,
+    "camara": "zoom_in_lento",
+    "sfx": "suspenso.mp3"
+  },
+  {
+    "imagen": "proyecto_actual/pag_008.jpg",
+    "texto": "¡Prepárate para el inicio de esta locura! Conoce a las tres guerreras que rodean a esta peculiar máquina en el capítulo uno: Fallece un fanático.",
+    "audio_voz": "proyecto_actual/voz_003.mp3",
+    "duracion_seg": 8.42,
+    "camara": "pan_arriba_abajo",
+    "sfx": "suspenso.mp3"
+  },
+  {
+    "imagen": "proyecto_actual/pag_009.jpg",
+    "texto": "¡Vaya que la tecnología ha avanzado! Las máquinas expendedoras ahora tienen suscripción mensual para una bebida diaria.",
+    "audio_voz": "proyecto_actual/voz_004.mp3",
+    "duracion_seg": 7.15,
+    "camara": "zoom_in_lento",
+    "sfx": "suspenso.mp3"
+  },
+  {
+    "imagen": "proyecto_actual/pag_010.jpg",
+    "texto": "¿Una trampa para compradores? ¡Para este otaku de las bebidas, cada máquina expendedora es un cofre del tesoro esperando ser abierto!",
+    "audio_voz": "proyecto_actual/voz_005.mp3",
+    "duracion_seg": 7.73,
+    "camara": "zoom_in_lento",
+    "sfx": "suspenso.mp3"
+  },
+  {
+    "imagen": "proyecto_actual/pag_011.jpg",
+    "texto": "¡Un camión fuera de control amenaza con arrollarlo todo! Justo frente a su amada máquina expendedora.",
+    "audio_voz": "proyecto_actual/voz_006.mp3",
+    "duracion_seg": 6.02,
+    "camara": "zoom_in_lento",
+    "sfx": "suspenso.mp3"
+  },
+  {
+    "imagen": "proyecto_actual/pag_012.jpg",
+    "texto": "¡No puede permitir que le pase nada a su amada máquina! Se lanza al vacío sin pensarlo para salvarla.",
+    "audio_voz": "proyecto_actual/voz_007.mp3",
+    "duracion_seg": 6.24,
+    "camara": "zoom_in_lento",
+    "sfx": "suspenso.mp3"
+  }
+]

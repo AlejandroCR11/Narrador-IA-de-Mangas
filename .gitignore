@@ -1,0 +1,28 @@
+# Credenciales y configuracion local (NO subir tu API Key)
+config_gui.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Node / Remotion
+node_modules/
+motor-remotion/node_modules/
+motor-remotion/.remotion/
+
+# Mantener carpetas vacias ignorando su contenido pesado
+Mangas/*
+!Mangas/.gitkeep
+
+motor-remotion/out/*
+!motor-remotion/out/.gitkeep
+
+motor-remotion/public/proyecto_actual/*
+!motor-remotion/public/proyecto_actual/.gitkeep
+
+motor-remotion/public/musica/*
+!motor-remotion/public/musica/.gitkeep
+
+motor-remotion/public/sfx/*
+!motor-remotion/public/sfx/.gitkeep

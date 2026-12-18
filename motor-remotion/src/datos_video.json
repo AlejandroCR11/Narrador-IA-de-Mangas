@@ -1,0 +1,575 @@
+{
+  "titulo": "El_Susurro_del_Bosque",
+  "fps": 30,
+  "escenas": [
+    {
+      "tarjeta": "CRUJIDO EN LA OSCURIDAD",
+      "escenario": "bosque",
+      "clima": "niebla",
+      "personaje": "caminando",
+      "audio": "audio/escena_0.mp3",
+      "duracionFrames": 145,
+      "palabras": [
+        {
+          "texto": "Escuché",
+          "inicio": 0.096291,
+          "fin": 0.5361239999999999
+        },
+        {
+          "texto": "pasos",
+          "inicio": 0.547666,
+          "fin": 0.883332
+        },
+        {
+          "texto": "pesados",
+          "inicio": 0.894916,
+          "fin": 1.323166
+        },
+        {
+          "texto": "crujiendo",
+          "inicio": 1.334708,
+          "fin": 1.739791
+        },
+        {
+          "texto": "entre",
+          "inicio": 1.751375,
+          "fin": 1.971291
+        },
+        {
+          "texto": "los",
+          "inicio": 1.982875,
+          "fin": 2.1565
+        },
+        {
+          "texto": "árboles",
+          "inicio": 2.168041,
+          "fin": 2.561541
+        },
+        {
+          "texto": "oscuros",
+          "inicio": 2.573166,
+          "fin": 3.012999
+        },
+        {
+          "texto": "de",
+          "inicio": 3.024541,
+          "fin": 3.093999
+        },
+        {
+          "texto": "la",
+          "inicio": 3.105541,
+          "fin": 3.186541
+        },
+        {
+          "texto": "medianoche",
+          "inicio": 3.198166,
+          "fin": 3.799999
+        }
+      ],
+      "monstruo": "ninguno",
+      "plano": "abierto",
+      "sfx": "pasos"
+    },
+    {
+      "tarjeta": "FIGURA EN LA NIEBLA",
+      "escenario": "bosque",
+      "clima": "niebla",
+      "personaje": "caminando",
+      "audio": "audio/escena_1.mp3",
+      "duracionFrames": 148,
+      "palabras": [
+        {
+          "texto": "La",
+          "inicio": 0.096291,
+          "fin": 0.235166
+        },
+        {
+          "texto": "densa",
+          "inicio": 0.24675,
+          "fin": 0.55925
+        },
+        {
+          "texto": "niebla",
+          "inicio": 0.570833,
+          "fin": 0.9180410000000001
+        },
+        {
+          "texto": "fría",
+          "inicio": 0.929625,
+          "fin": 1.172666
+        },
+        {
+          "texto": "ocultaba",
+          "inicio": 1.18425,
+          "fin": 1.635625
+        },
+        {
+          "texto": "la",
+          "inicio": 1.647208,
+          "fin": 1.751374
+        },
+        {
+          "texto": "figura",
+          "inicio": 1.762958,
+          "fin": 2.1449160000000003
+        },
+        {
+          "texto": "alta",
+          "inicio": 2.1565,
+          "fin": 2.388
+        },
+        {
+          "texto": "que",
+          "inicio": 2.399541,
+          "fin": 2.515291
+        },
+        {
+          "texto": "me",
+          "inicio": 2.526833,
+          "fin": 2.607833
+        },
+        {
+          "texto": "seguía",
+          "inicio": 2.619458,
+          "fin": 2.978249
+        },
+        {
+          "texto": "sigilosamente",
+          "inicio": 2.989833,
+          "fin": 3.904166
+        }
+      ],
+      "monstruo": "acechando",
+      "plano": "abierto",
+      "sfx": "latido"
+    },
+    {
+      "tarjeta": "RESPIRACIÓN HELADA",
+      "escenario": "bosque",
+      "clima": "niebla",
+      "personaje": "quieto",
+      "audio": "audio/escena_2.mp3",
+      "duracionFrames": 127,
+      "palabras": [
+        {
+          "texto": "Me",
+          "inicio": 0.096291,
+          "fin": 0.223624
+        },
+        {
+          "texto": "detuve",
+          "inicio": 0.235166,
+          "fin": 0.570832
+        },
+        {
+          "texto": "en",
+          "inicio": 0.582416,
+          "fin": 0.686582
+        },
+        {
+          "texto": "seco",
+          "inicio": 0.698166,
+          "fin": 1.010666
+        },
+        {
+          "texto": "cuando",
+          "inicio": 1.022208,
+          "fin": 1.2768329999999999
+        },
+        {
+          "texto": "una",
+          "inicio": 1.288416,
+          "fin": 1.485166
+        },
+        {
+          "texto": "respiración",
+          "inicio": 1.49675,
+          "fin": 2.0754580000000002
+        },
+        {
+          "texto": "helada",
+          "inicio": 2.087041,
+          "fin": 2.376374
+        },
+        {
+          "texto": "rozó",
+          "inicio": 2.387958,
+          "fin": 2.700458
+        },
+        {
+          "texto": "mi",
+          "inicio": 2.712041,
+          "fin": 2.827791
+        },
+        {
+          "texto": "nuca",
+          "inicio": 2.839333,
+          "fin": 3.198124
+        }
+      ],
+      "monstruo": "acechando",
+      "plano": "abierto",
+      "sfx": "latido"
+    },
+    {
+      "tarjeta": "OJOS AMARILLOS",
+      "escenario": "bosque",
+      "clima": "niebla",
+      "personaje": "quieto",
+      "audio": "audio/escena_3.mp3",
+      "duracionFrames": 130,
+      "palabras": [
+        {
+          "texto": "Giré",
+          "inicio": 0.097208,
+          "fin": 0.363416
+        },
+        {
+          "texto": "la",
+          "inicio": 0.375,
+          "fin": 0.479166
+        },
+        {
+          "texto": "cabeza",
+          "inicio": 0.49075,
+          "fin": 0.907416
+        },
+        {
+          "texto": "y",
+          "inicio": 0.919,
+          "fin": 0.9884580000000001
+        },
+        {
+          "texto": "vi",
+          "inicio": 1.0,
+          "fin": 1.11575
+        },
+        {
+          "texto": "sus",
+          "inicio": 1.127333,
+          "fin": 1.347249
+        },
+        {
+          "texto": "ojos",
+          "inicio": 1.358791,
+          "fin": 1.6365820000000002
+        },
+        {
+          "texto": "amarillos",
+          "inicio": 1.648166,
+          "fin": 2.1111240000000002
+        },
+        {
+          "texto": "brillando",
+          "inicio": 2.122666,
+          "fin": 2.550916
+        },
+        {
+          "texto": "con",
+          "inicio": 2.5625,
+          "fin": 2.724541
+        },
+        {
+          "texto": "hambre",
+          "inicio": 2.736125,
+          "fin": 2.967625
+        },
+        {
+          "texto": "pura",
+          "inicio": 2.979166,
+          "fin": 3.303249
+        }
+      ],
+      "monstruo": "acechando",
+      "plano": "primer_plano_monstruo",
+      "sfx": "grunido"
+    },
+    {
+      "tarjeta": "COMIENZA LA HUÍDA",
+      "escenario": "bosque",
+      "clima": "niebla",
+      "personaje": "corriendo",
+      "audio": "audio/escena_4.mp3",
+      "duracionFrames": 152,
+      "palabras": [
+        {
+          "texto": "Un",
+          "inicio": 0.096291,
+          "fin": 0.235166
+        },
+        {
+          "texto": "rugido",
+          "inicio": 0.24675,
+          "fin": 0.617125
+        },
+        {
+          "texto": "gutural",
+          "inicio": 0.628708,
+          "fin": 1.045374
+        },
+        {
+          "texto": "rasgó",
+          "inicio": 1.056958,
+          "fin": 1.3810410000000002
+        },
+        {
+          "texto": "el",
+          "inicio": 1.392583,
+          "fin": 1.462041
+        },
+        {
+          "texto": "silencio",
+          "inicio": 1.473625,
+          "fin": 2.029166
+        },
+        {
+          "texto": "y",
+          "inicio": 2.04075,
+          "fin": 2.1449160000000003
+        },
+        {
+          "texto": "empecé",
+          "inicio": 2.1565,
+          "fin": 2.5615829999999997
+        },
+        {
+          "texto": "a",
+          "inicio": 2.573166,
+          "fin": 2.642624
+        },
+        {
+          "texto": "correr",
+          "inicio": 2.654166,
+          "fin": 3.001374
+        },
+        {
+          "texto": "desesperadamente",
+          "inicio": 3.012958,
+          "fin": 4.019916
+        }
+      ],
+      "monstruo": "persiguiendo",
+      "plano": "abierto",
+      "sfx": "pasos"
+    },
+    {
+      "tarjeta": "CAÍDA FATAL",
+      "escenario": "bosque",
+      "clima": "niebla",
+      "personaje": "caido",
+      "audio": "audio/escena_5.mp3",
+      "duracionFrames": 145,
+      "palabras": [
+        {
+          "texto": "Tropecé",
+          "inicio": 0.096291,
+          "fin": 0.512957
+        },
+        {
+          "texto": "con",
+          "inicio": 0.524541,
+          "fin": 0.686582
+        },
+        {
+          "texto": "una",
+          "inicio": 0.698166,
+          "fin": 0.8486239999999999
+        },
+        {
+          "texto": "raíz",
+          "inicio": 0.860166,
+          "fin": 1.195832
+        },
+        {
+          "texto": "oculta",
+          "inicio": 1.207416,
+          "fin": 1.5662070000000001
+        },
+        {
+          "texto": "y",
+          "inicio": 1.577791,
+          "fin": 1.6356659999999998
+        },
+        {
+          "texto": "caí",
+          "inicio": 1.647208,
+          "fin": 1.913416
+        },
+        {
+          "texto": "pesadamente",
+          "inicio": 1.925,
+          "fin": 2.619458
+        },
+        {
+          "texto": "sobre",
+          "inicio": 2.631,
+          "fin": 2.908791
+        },
+        {
+          "texto": "la",
+          "inicio": 2.920375,
+          "fin": 3.012958
+        },
+        {
+          "texto": "tierra",
+          "inicio": 3.024541,
+          "fin": 3.360207
+        },
+        {
+          "texto": "húmeda",
+          "inicio": 3.37175,
+          "fin": 3.8
+        }
+      ],
+      "monstruo": "persiguiendo",
+      "plano": "abierto",
+      "sfx": "impacto"
+    },
+    {
+      "tarjeta": "GARRAS CERCA",
+      "escenario": "bosque",
+      "clima": "niebla",
+      "personaje": "caido",
+      "audio": "audio/escena_6.mp3",
+      "duracionFrames": 164,
+      "palabras": [
+        {
+          "texto": "Sentí",
+          "inicio": 0.096291,
+          "fin": 0.501374
+        },
+        {
+          "texto": "sus",
+          "inicio": 0.512958,
+          "fin": 0.709708
+        },
+        {
+          "texto": "garras",
+          "inicio": 0.721291,
+          "fin": 1.045374
+        },
+        {
+          "texto": "largas",
+          "inicio": 1.056958,
+          "fin": 1.438916
+        },
+        {
+          "texto": "y",
+          "inicio": 1.450458,
+          "fin": 1.508333
+        },
+        {
+          "texto": "frías",
+          "inicio": 1.519916,
+          "fin": 1.867124
+        },
+        {
+          "texto": "arrastrándose",
+          "inicio": 1.878708,
+          "fin": 2.5268740000000003
+        },
+        {
+          "texto": "despacio",
+          "inicio": 2.538416,
+          "fin": 3.0476659999999995
+        },
+        {
+          "texto": "por",
+          "inicio": 3.05925,
+          "fin": 3.232875
+        },
+        {
+          "texto": "mi",
+          "inicio": 3.244458,
+          "fin": 3.3370409999999997
+        },
+        {
+          "texto": "espalda",
+          "inicio": 3.348625,
+          "fin": 3.753708
+        },
+        {
+          "texto": "temblorosa",
+          "inicio": 3.765291,
+          "fin": 4.413457
+        }
+      ],
+      "monstruo": "persiguiendo",
+      "plano": "primer_plano_monstruo",
+      "sfx": "grunido"
+    },
+    {
+      "tarjeta": "OSCURIDAD TOTAL",
+      "escenario": "bosque",
+      "clima": "ninguno",
+      "personaje": "ninguno",
+      "audio": "audio/escena_7.mp3",
+      "duracionFrames": 135,
+      "palabras": [
+        {
+          "texto": "El",
+          "inicio": 0.096291,
+          "fin": 0.281457
+        },
+        {
+          "texto": "grito",
+          "inicio": 0.293041,
+          "fin": 0.570832
+        },
+        {
+          "texto": "final",
+          "inicio": 0.582416,
+          "fin": 0.894916
+        },
+        {
+          "texto": "se",
+          "inicio": 0.9065,
+          "fin": 0.9990829999999999
+        },
+        {
+          "texto": "apagó",
+          "inicio": 1.010666,
+          "fin": 1.2999990000000001
+        },
+        {
+          "texto": "mientras",
+          "inicio": 1.311583,
+          "fin": 1.716666
+        },
+        {
+          "texto": "la",
+          "inicio": 1.72825,
+          "fin": 1.7745409
+        },
+        {
+          "texto": "oscuridad",
+          "inicio": 1.786125,
+          "fin": 2.202791
+        },
+        {
+          "texto": "me",
+          "inicio": 2.214333,
+          "fin": 2.3300829999999997
+        },
+        {
+          "texto": "tragaba",
+          "inicio": 2.341666,
+          "fin": 2.735166
+        },
+        {
+          "texto": "por",
+          "inicio": 2.74675,
+          "fin": 2.908791
+        },
+        {
+          "texto": "completo",
+          "inicio": 2.920375,
+          "fin": 3.441208
+        }
+      ],
+      "monstruo": "persiguiendo",
+      "plano": "abierto",
+      "sfx": "impacto"
+    }
+  ]
+}
